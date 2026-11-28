@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.coverage
+htmlcov/
+.slake8
+pytest.int
+app_old.py

@@ -1,0 +1,11 @@
+groups:
+  - name: status-api-alerts
+    rules:
+      - alert: AppDown
+        expr: up{job="status-api"} == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Status API is down"
+          description: "The Status API has been unavailable for more than 2 minutes."
